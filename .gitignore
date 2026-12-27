@@ -1,0 +1,34 @@
+# Data and large regenerated outputs
+/data/raw/
+/data/processed/
+/data/intermediate/
+/results/preliminary/bengalese/marker_audit.tsv
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.sra
+*.qs
+*.rds
+*.h5ad
+*.h5
+*.mtx
+*.mtx.gz
+*.partial
+*.tar
+*.tar.gz
+*.zip
+# Environment and credentials
+.env
+.env.*
+*.key
+.Rhistory
+.RData
+.Rproj.user/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
