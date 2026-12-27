@@ -1,0 +1,52 @@
+{
+  "dataset": "GSE150486",
+  "species": "Bengalese finch (Lonchura striata domestica)",
+  "genes": 19857,
+  "cells": 4110,
+  "regions": {
+    "ra": 1830,
+    "hvc": 2278,
+    "arco": 2
+  },
+  "hvc_clusters": {
+    "Astro": 56,
+    "Mural": 68,
+    "Endo": 318,
+    "Micro": 396,
+    "Oligo": 121,
+    "OPC": 193,
+    "RBC": 149,
+    "HVC_Glut-4": 26,
+    "HVC_Glut-1": 297,
+    "HVC_Glut-2": 244,
+    "HVC_Glut-3": 53,
+    "HVC_Glut-5": 4,
+    "Pre-5": 25,
+    "Pre-4": 35,
+    "Pre-3": 108,
+    "Pre-2": 3,
+    "GABA-2": 46,
+    "GABA-1": 59,
+    "GABA-Pre": 42,
+    "GABA-5": 12,
+    "GABA-7": 5,
+    "GABA-3": 14,
+    "GABA-8": 2,
+    "GABA-4": 1,
+    "GABA-6": 1
+  },
+  "target_cells": 244,
+  "reference_cells": 380,
+  "exploratory_marker_count": 86,
+  "files": {
+    "GSE150486_metadata.txt.gz": {
+      "bytes": 85427,
+      "sha256": "0d9763f7a7f28553e1a9ec65b8252587c771f166e4c3fbecc5cfcb6b2ee9189a"
+    },
+    "GSE150486_umi_counts.txt.gz": {
+      "bytes": 3906454,
+      "sha256": "28efbeda230a8abbcda933e722948a0be4edb49ec335ea9648b6ae9b280ba0b5"
+    }
+  },
+  "caveat": "Descriptive cluster comparison only; pooled cells are not independent biological replicates. No human ortholog validation or disease enrichment has been performed."
+}
