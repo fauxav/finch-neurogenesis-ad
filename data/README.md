@@ -5,9 +5,9 @@ Raw/large datasets are retrieved independently and deliberately excluded from Gi
 | Source | Link | Material | Status |
 |---|---|---|---|
 | Zebra finch | [GSE153665](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153665) | GSE153665_RAW.tar, 4 count tables (three HVC, one RA) | Downloaded and inventoried locally; no author cluster labels in archive |
-| Zebra finch original labels | [Authors' HVC_RA folder](https://cloud.biohpc.swmed.edu/index.php/s/nLicEtkmjGGmRF8?dir=/HVC_RA) | HVC_RA.qs (merged Seurat v3, about 2.1 GB) | Confirmed available, not yet downloaded or opened |
+| Zebra finch original labels | [Authors' HVC_RA folder](https://cloud.biohpc.swmed.edu/index.php/s/nLicEtkmjGGmRF8?dir=/HVC_RA) | HVC_RA.qs (merged Seurat v3, about 2.1 GB); HVC_RA_GLUT.qs (glutamatergic subset, about 940 MB) | Smaller subset loaded locally and inspected; 11,689 zebra HVC nuclei; count-table barcode matching pending |
 | Bengalese finch | [GSE150486](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150486) | GSE150486_metadata.txt.gz and GSE150486_umi_counts.txt.gz | Available; pilot complete |
-| Human hippocampus | [GSE268609](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268609); [Nature paper](https://doi.org/10.1038/s41586-026-10169-4) | Supplementary Table 9 (AD vs HA DE results) and full tested-gene information | Identified; acquisition pending |
+| Human hippocampus | [GSE268609](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268609); [Nature paper](https://doi.org/10.1038/s41586-026-10169-4) | Supplementary Table 9 (AD vs HA DE results) and full tested-gene information | Published Supplementary Table 9 retrieved and preliminarily inspected; full tested-gene universe pending |
 | Zebra finch reference | [GCF_048771995.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_048771995.1/) | T2T reference FASTA and matched annotation | Identified; download and identifier reconciliation pending |
 
 ## Zebra finch counts
@@ -24,7 +24,7 @@ The original study integrated Bengalese and zebra finch cells via Seurat. Use th
 
 ## Human data
 
-Obtain Supplementary Table 9 from the publication's supplementary files. Confirm the correct immature-neuron AD vs healthy-ager contrast, gene identifiers, adjusted p-values and eligible tested genes. A list containing only significant genes cannot serve as the full tested gene background. No protected participant data or nonpublic datasets are needed for the initial project.
+Published Supplementary Table 9 was retrieved from the publication's supplementary files ([archive](https://pmc-oa-opendata.s3.amazonaws.com/PMC13048220.2/41586_2026_10169_MOESM9_ESM.zip)). The immature-neuron AD vs healthy-ager contrast has only two reported genes at q < 0.05; full tested-gene information is still required. Confirm gene identifiers and eligible tested genes before analysis. A list containing only significant genes cannot serve as the full tested gene background. No protected participant data or nonpublic datasets are needed for the initial project.
 
 ## Reference
 
