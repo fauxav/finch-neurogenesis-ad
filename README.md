@@ -8,16 +8,6 @@ Are genes associated with adult neurogenesis in zebra finches overrepresented am
 
 **Hypothesis:** Some gene programs involved in neuronal maturation are conserved across birds and humans; genes marking immature finch neurons may be disproportionately altered in AD. This is a testable hypothesis, not a result.
 
-## Study design
-
-- Primary species: zebra finch (*Taeniopygia guttata*), GSE153665 (2021), single-nucleus RNA-seq from adult HVC and RA.
-- Cross-species validation: Bengalese finch (*Lonchura striata domestica*), GSE150486 (2021), single-cell RNA-seq.
-- Human comparison: GSE268609 (2026), hippocampal single-nucleus transcriptomics; target the published AD vs healthy ager contrast in immature neurons.
-- Updated zebra finch genome: GCF_048771995.1, T2T reference; use for annotation/orthology validation, with raw-read realignment an optional extension.
-- Use Galaxy for suitable processing, QC, Scanpy-based analysis and workflow provenance; R/Seurat for access to published annotations and Python/R for cross-species analysis.
-
-The primary statistical comparison is within each species, followed by ortholog mapping and enrichment, not direct comparison of raw expression between species.
-
 ## Current checkpoint (2026-12-27)
 
 | Component | Status |
