@@ -14,9 +14,11 @@ Are genes associated with adult neurogenesis in zebra finches overrepresented am
 |---|---|
 | Bengalese finch descriptive pilot | Completed: 19,857 gene labels, 4,110 cells; 244 candidate immature HVC_Glut-2 cells versus 380 other HVC glutamatergic cells; 86 exploratory gene candidates |
 | Zebra finch count matrices | Downloaded and inventoried: 17,430 unique gene labels per matrix, 35,534 nucleus rows across four libraries before QC (29,633 HVC) |
-| Published zebra finch cluster labels | Located in the authors' merged Seurat resource; object not yet downloaded or validated |
-| Human AD differential-expression data | Target study identified; Supplementary Table 9 and full tested-gene background not yet acquired |
+| Published zebra finch cluster labels | Loaded author-annotated `HVC_RA_GLUT.qs` in RStudio: 13,297 nuclei/cells across species and regions; 11,689 zebra HVC nuclei, including 2,472 HVC_GLUT-2, 6,961 other HVC_GLUT nuclei and 2,256 precursors |
+| Human AD differential-expression data | Published Supplementary Table 9 retrieved and preliminarily inspected; full tested-gene background still needed |
 | Human orthologs, enrichment tests, Galaxy workflow runs | Not yet completed |
+
+Next: cross-tabulate zebra HVC clusters by original library, check available RNA expression assays and reconcile cell IDs with GEO count matrices. No zebra marker testing has been performed yet.
 
 The Bengalese candidates are **descriptive, not statistical marker calls**; no AD enrichment or cross-species conservation has been demonstrated. The authors describe HVC_Glut-2 as a candidate immature population, not experimentally birth-dated neurons.
 
