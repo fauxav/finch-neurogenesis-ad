@@ -1,0 +1,4 @@
+seurat_library,barcode_suffix,geo_library,matched_nuclei,original_geo_rows
+HVC_AV_C_seurat,_2,HVC_1,5056,10554
+HVC_CTRL_C_seurat,_1,HVC_3,2313,9612
+HVC_X_C_seurat,_3,HVC_2,4320,9467

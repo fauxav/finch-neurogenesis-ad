@@ -1,0 +1,3 @@
+# Observed results
+
+These compact CSV files transcribe the user's RStudio console outputs from 27 December 2026. Totals, percentages and sample labels were calculated from those reported outputs. An independent local inspection of the available GEO TAR corroborated the three HVC row totals, header lengths and presence of all six sampled raw barcodes in their corrected libraries, each with 17,430 values. No author QS object was available here for an independent count-equality rerun. The full metadata and gene map can be regenerated using scripts/R/audit/run_audit.R. No raw expression matrices or human participant-level data are included.

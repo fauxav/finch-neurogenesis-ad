@@ -40,6 +40,26 @@ Primary target: HVC_GLUT-2 (2,472); comparator: HVC_GLUT-1/-3/-4/-5 (6,961); pre
 
 - Human Supplementary Table 9 retrieved and preliminarily inspected. In the AD versus healthy ager immature-neuron contrast, 45 genes are reported, two with q < 0.05 (SCN1A-AS1 and MLIP, both downregulated). The reported table is a filtered list, not the complete tested-gene universe; no enrichment test has been run.
 
+## 2026-12-27 — Zebra annotation and RNA provenance audit completed
+
+- Confirmed all nine published HVC clusters represented in all three libraries. Full counts are recorded in [cluster_by_library.csv](../results/preliminary/zebra_audit/cluster_by_library.csv). HVC_GLUT-4 was particularly sparse in HVC_X (23 nuclei); comparator composition warrants sensitivity analysis.
+- Inspected RNA, SCT, and integrated assays. Integrated was default; selected the original RNA count layer (19,857 features × 13,297 profiles). Every filtered zebra HVC nucleus had an RNA count column.
+- Streamed the three compressed GEO HVC tables in small chunks rather than loading dense matrices. Discovered the tables were space-delimited (not tab-delimited), with quoted row identifiers handled during parsing. All raw barcodes were 16 A/C/G/T bases with zero duplicates within each library.
+- Compared library-specific barcode overlaps, not numeric suffixes. The initial hypothetical suffix-based mapping was wrong. Corrected mapping:
+
+| Author library | Seurat suffix | GEO library | Matches | Original GEO rows |
+|---|---|---|---:|---:|
+| HVC_AV_C_seurat | _2 | HVC_1 (GSM4649016) | 5,056 | 10,554 |
+| HVC_CTRL_C_seurat | _1 | HVC_3 (GSM4649018) | 2,313 | 9,612 |
+| HVC_X_C_seurat | _3 | HVC_2 (GSM4649017) | 4,320 | 9,467 |
+
+All 11,689 filtered nuclei matched their empirically verified library. Small off-diagonal barcode overlaps reflect barcode reuse across separate libraries; use the library and barcode together. The precise attrition by individual filtering stage has not been reconstructed.
+
+- Identical GEO headers across three HVC tables: 17,430 unique labels. 17,416 matched exactly; the remaining 14 NKX labels differed solely by periods vs hyphens. Mapped all labels one-to-one to the Seurat names with no duplicates. The 2,427 additional author-object features had zero nonzero counts in the selected zebra HVC nuclei.
+- Compared raw GEO and RNA assay counts for the first HVC_GLUT-2 and HVC_GLUT-1 nucleus in each library (six nuclei × 17,430 genes = 104,580 expression values): **zero mismatches**. This is a deterministic sample-based spot-check, not full matrix equality. Independently confirmed the sampled raw barcode positions and row widths in the available GEO TAR during preparation of the research notebook; no separate author-QS rerun was performed.
+- Wrote a dated checkpoint bundle with R scripts, compact observed-results summaries and a reproducible export procedure. Full per-nucleus metadata and expression datasets remain local; no raw datasets are committed.
+- Discussed scientific significance: a conserved maturation program disproportionately dysregulated in AD could prioritize hypotheses, but overlap is neither a causal mechanism nor direct equivalence of HVC and hippocampal cells. A null finding is scientifically informative.
+
 ## Next decision gate
 
-Tabulate cluster-by-library counts, inspect expression assays, verify library/barcode matching with GEO counts, and define a reproducible sample-aware finch marker procedure. Obtain full human tested-gene statistics before disease enrichment. Review design limitations with a research mentor.
+Acquire the complete human immature-neuron AD vs healthy ager tested-gene universe and signed differential expression statistics. The filtered Table 9 result alone cannot provide this. Evaluate feasibility of directional ranked enrichment versus threshold-based ORA; freeze marker, orthology, and statistical criteria before overlap testing. Estimate zebra markers with library-aware/pseudobulk approaches (only three pooled libraries), check cross-library consistency, and add healthy-human immature vs mature and mature-neuron AD controls if feasible. No zebra markers, orthology, enrichment, or T2T realignment have been performed.

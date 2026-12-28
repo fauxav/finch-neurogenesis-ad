@@ -14,11 +14,21 @@ Are genes associated with adult neurogenesis in zebra finches overrepresented am
 |---|---|
 | Bengalese finch descriptive pilot | Completed: 19,857 gene labels, 4,110 cells; 244 candidate immature HVC_Glut-2 cells versus 380 other HVC glutamatergic cells; 86 exploratory gene candidates |
 | Zebra finch count matrices | Downloaded and inventoried: 17,430 unique gene labels per matrix, 35,534 nucleus rows across four libraries before QC (29,633 HVC) |
-| Published zebra finch cluster labels | Loaded author-annotated `HVC_RA_GLUT.qs` in RStudio: 13,297 nuclei/cells across species and regions; 11,689 zebra HVC nuclei, including 2,472 HVC_GLUT-2, 6,961 other HVC_GLUT nuclei and 2,256 precursors |
+| Published zebra finch cluster labels and count audit | **Completed:** 11,689 zebra HVC nuclei (2,472 HVC_GLUT-2, 6,961 comparator, 2,256 precursor); all annotations matched to GEO, all 17,430 gene labels reconciled, 104,580 expression values spot-checked with zero mismatches. |
 | Human AD differential-expression data | Published Supplementary Table 9 retrieved and preliminarily inspected; full tested-gene background still needed |
 | Human orthologs, enrichment tests, Galaxy workflow runs | Not yet completed |
 
-Next: cross-tabulate zebra HVC clusters by original library, check available RNA expression assays and reconcile cell IDs with GEO count matrices. No zebra marker testing has been performed yet.
+**Next:** obtain the complete human AD vs healthy ager immature-neuron tested-gene statistics and define sample-aware zebra marker criteria before disease enrichment. The human supplementary results currently report only two q < 0.05 genes for that contrast; a rank-based analysis is worth considering if complete signed statistics can be obtained.
+
+### Reproduce the zebra annotation audit
+
+From the repository root, with the smaller author `HVC_RA_GLUT.qs` object and `GSE153665_RAW.tar` downloaded locally:
+
+```r
+source("scripts/R/audit/run_audit.R")
+```
+
+Select the QS and TAR inputs when prompted. The runner saves output to `data/processed/zebra_audit/` (ignored by Git). See the [R audit instructions](scripts/R/README.md) and [observed results](results/preliminary/zebra_audit/README.md). The scripts consolidate the successful RStudio commands; they have not been independently rerun end-to-end on the full author object here. The six-nucleus spot-check is not a full matrix comparison. No zebra marker testing has been performed yet.
 
 The Bengalese candidates are **descriptive, not statistical marker calls**; no AD enrichment or cross-species conservation has been demonstrated. The authors describe HVC_Glut-2 as a candidate immature population, not experimentally birth-dated neurons.
 
@@ -41,6 +51,7 @@ The script downloads two small processed GEO files if missing and generates the 
 - [Galaxy workflow plan](workflows/galaxy/README.md)
 - [R annotation extraction instructions](scripts/R/README.md)
 - [Preliminary results](results/preliminary/README.md)
+- [Completed zebra annotation audit](results/preliminary/zebra_audit/README.md)
 
 ## Four-week scope
 

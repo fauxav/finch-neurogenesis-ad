@@ -20,4 +20,4 @@ Use the original 10x FASTQs and exact T2T FASTA/GTF with STARsolo (or a suitable
 - [Scanpy Python notebook on Galaxy](https://training.galaxyproject.org/training-material/topics/single-cell/tutorials/scrna-case-jupyter_basic-pipeline/tutorial.html)
 - [10x preprocessing with STARsolo](https://training.galaxyproject.org/training-material/topics/single-cell/tutorials/scrna-preprocessing-tenx/tutorial.html)
 
-**Status:** No Galaxy history, tool run, or exported workflow exists yet. This is a plan, not an executable workflow.
+**Status (2026-12-27):** GEO archive and the author QS object were uploaded to the user's Galaxy history; the interactive RStudio job stayed in the starting state, so the annotation and count-provenance audit was run locally in RStudio. No validated Galaxy analysis workflow has been run or exported. The [R audit](../../scripts/R/README.md) provides verified metadata export; this Galaxy plan remains optional for subsequent processing.
